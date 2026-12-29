@@ -1,5 +1,5 @@
 /* ↓↓↓ 把 Apps Script 部署後拿到的網址貼在引號裡（結尾是 /exec），只需要改這一行 ↓↓↓ */
-const API = '在這裡貼上網址';
+const API = 'https://script.google.com/macros/s/AKfycby_gdlHi7kk6pUzBOt66d7jFFHo_0uBT99eXa-dGXyIFOqKcW6L7MvWruJvkl-VTTMw/exec';
 
 /* 以下不用改。還沒貼網址時是「試用模式」：可以隨便玩，資料只留在自己的瀏覽器 */
 const DEMO = API === '在這裡貼上網址';
